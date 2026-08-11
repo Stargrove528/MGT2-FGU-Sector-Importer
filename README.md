@@ -268,4 +268,4 @@ It is not a general Fantasy Grounds XML importer and may not produce the correct
 
 ## Disclaimer
 
-Traveller, Fantasy Grounds, Mongoose Traveller, and TravellerMap are the property or services of their respective owners. This project is an independent utility and is not affiliated with or endorsed by those projects or companies.
+Traveller, Fantasy Grounds, Mongoose Traveller, and TravellerMap are the property or services of their respective owners. This project is an independent utility and is not affiliated with or endorsed by those projects or companies. Use at your own risk as this WILL make changes to your db.xml and could cause it not to open properly. I take no responsibility for damage to your campaign data files.
