@@ -28,7 +28,7 @@ It was created to avoid manually creating hundreds of Traveller world records wh
 
 The script uses an existing Location record as an XML template. If the `<location>` section is empty, there is no record to clone and the import will fail.
 
-If necessary, create one World/Location record manually in Fantasy Grounds before running the script.
+Create one World/Location record manually in Fantasy Grounds before running the script.
 
 ## Requirements
 
